@@ -42,21 +42,11 @@ To list the placeholders that are left, run:
 grep -rn '{{' --include='*.html' .
 ```
 
-## TODO: add app-ads.txt
+## app-ads.txt
 
-AdMob checks `app-ads.txt` to confirm that you are the seller of the ads in your app. Add it when you have your AdMob publisher ID.
+AdMob reads `app-ads.txt` at the root of this site to confirm who sells the ads in the app. The file holds the studio's AdMob publisher ID.
 
-1. In AdMob, find your publisher ID. It has the form `pub-1234567890123456`.
-2. Create `app-ads.txt` at the root of this folder with this one line, with your ID in place of `{{ADMOB_PUBLISHER_ID}}`:
-
-	```
-	google.com, {{ADMOB_PUBLISHER_ID}}, DIRECT, f08c47fec0942fa0
-	```
-
-3. Publish, then open `https://starspangames.github.io/app-ads.txt` and check that the line shows.
-4. Make sure that the developer website in Google Play Console and App Store Connect is this site. AdMob looks for the file at the root of that domain.
-
-AdMob shows the status of the file on its **app-ads.txt** page.
+The developer website in Google Play Console and App Store Connect must be this site, because AdMob looks for the file at the root of that domain. AdMob shows the status of the file on its **app-ads.txt** page.
 
 ## Publish on GitHub Pages
 
