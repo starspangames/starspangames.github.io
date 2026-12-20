@@ -7,7 +7,7 @@ The public website of Starspan. It holds the studio landing page and the PeekaBr
 | File | What it is | Public URL |
 | --- | --- | --- |
 | `index.html` | Studio landing page with PeekaBridge and its store links | `https://starspangames.github.io/` |
-| `peekabridge/privacy.html` | PeekaBridge privacy policy, effective 2026-12-19 | `https://starspangames.github.io/peekabridge/privacy.html` |
+| `peekabridge/privacy.html` | PeekaBridge privacy policy, effective 2026-12-21 | `https://starspangames.github.io/peekabridge/privacy.html` |
 | `peekabridge/support.html` | PeekaBridge support page: contact, rules, questions | `https://starspangames.github.io/peekabridge/support.html` |
 | `style.css` | The one stylesheet that every page uses | |
 | `mark.svg` | Starspan mark, used as the landing page image and the favicon | |
